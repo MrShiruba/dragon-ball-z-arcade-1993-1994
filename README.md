@@ -1,4 +1,4 @@
-# dbz-arcade-ripper
+# Dragon Ball Z / Dragon Ball Z 2 Super Battle (Arcade) – asset ripper
 
 Asset ripper for Banpresto's two **Dragon Ball Z** arcade fighting games (Konami hardware):
 
